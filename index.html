@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gerardo Galíndez | Arquitecto de Sueños Digitales - Diseño Web y Estrategia IA</title>
+    
+    <!-- SEO Básico -->
+    <meta name="description" content="Evoluciona tu negocio con Gerardo Galíndez. Diseño web de élite, identidad de marca, infraestructura en Hostinger y estrategias de infoproductos para emprendedores extraordinarios." />
+    <meta name="keywords" content="Gerardo Galindez, diseño web premium, branding, hotmart, infoproductos, arquitectura digital, SEO, argentina, diseño de logotipos, hosting de elite" />
+    <meta name="author" content="Gerardo Galíndez" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://gerardogalindez.com/" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Gerardo Galíndez | Arquitecto de Sueños Digitales" />
+    <meta property="og:description" content="Transformo visiones en realidades digitales de alto impacto. Diseño, estrategia y tecnología de élite." />
+    <meta property="og:url" content="https://gerardogalindez.com/" />
+    <meta property="og:site_name" content="Gerardo Galíndez" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Gerardo Galíndez | Arquitecto de Sueños Digitales" />
+    <meta name="twitter:description" content="Evoluciona tu negocio con diseño web de élite y estrategias digitales de alto rendimiento." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'deep-black': '#0A0A0F',
+              'gold': '#F5C842',
+              'teal-accent': '#00C6A7',
+              'orange-accent': '#FF6B35',
+            },
+            fontFamily: {
+              playfair: ['"Playfair Display"', 'serif'],
+              jakarta: ['"Plus Jakarta Sans"', 'sans-serif'],
+            },
+            animation: {
+              'pulse-gold': 'pulse-gold 3s infinite',
+              'infinite-scroll': 'infinite-scroll 25s linear infinite',
+              'spin-slow': 'spin 12s linear infinite',
+              'reverse-spin': 'reverse-spin 15s linear infinite',
+            },
+            keyframes: {
+              'pulse-gold': {
+                '0%, 100%': { boxShadow: '0 0 0 0 rgba(245, 200, 66, 0.4)' },
+                '50%': { boxShadow: '0 0 0 15px rgba(245, 200, 66, 0)' },
+              },
+              'infinite-scroll': {
+                from: { transform: 'translateX(0)' },
+                to: { transform: 'translateX(-50%)' },
+              },
+              'reverse-spin': {
+                from: { transform: 'rotate(360deg)' },
+                to: { transform: 'rotate(0deg)' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #0A0A0F;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #F5C842;
+        border-radius: 4px;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        cursor: none;
+      }
+      .cursor-follower {
+        pointer-events: none;
+        position: fixed;
+        width: 20px;
+        height: 20px;
+        background: #F5C842;
+        border-radius: 50%;
+        transform: translate(-50%, -50%);
+        transition: transform 0.1s ease-out;
+        z-index: 9999;
+        mix-blend-mode: difference;
+      }
+      @media (max-width: 768px) {
+        body { cursor: auto; }
+        .cursor-follower { display: none; }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.574.0"
+  }
+}
+</script>
+</head>
+  <body class="bg-deep-black text-gray-200 font-jakarta overflow-x-hidden">
+    <div id="root"></div>
+    <div class="cursor-follower" id="cursor" aria-hidden="true"></div>
+    <script>
+      const cursor = document.getElementById('cursor');
+      document.addEventListener('mousemove', (e) => {
+        cursor.style.left = e.clientX + 'px';
+        cursor.style.top = e.clientY + 'px';
+      });
+    </script>
+  </body>
+</html>
